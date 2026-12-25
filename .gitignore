@@ -1,0 +1,9 @@
+data/images/
+data/annotated/
+data/captures.db
+data/history.csv
+data/graph.png
+data/pipeline.log
+*.pt
+__pycache__/
+.venv/

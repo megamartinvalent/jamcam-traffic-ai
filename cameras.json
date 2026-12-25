@@ -1,0 +1,121 @@
+[
+  {
+    "id": "JamCams_00001.08750",
+    "name": "Hyde Park Corner/Park Lane",
+    "lat": 51.5033,
+    "lon": -0.15099,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.08750.jpg"
+  },
+  {
+    "id": "JamCams_00001.03604",
+    "name": "Elephant & Castle/Walworth Road",
+    "lat": 51.4934,
+    "lon": -0.1005,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03604.jpg"
+  },
+  {
+    "id": "JamCams_00001.04244",
+    "name": "Westminster Bridge Rd/Waterloo Rd",
+    "lat": 51.4986,
+    "lon": -0.10545,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04244.jpg"
+  },
+  {
+    "id": "JamCams_00001.04245",
+    "name": "Blackfriars Rd/St George",
+    "lat": 51.499,
+    "lon": -0.10493,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04245.jpg"
+  },
+  {
+    "id": "JamCams_00001.04328",
+    "name": "Vauxhall Brd Rd/Drummond Gt",
+    "lat": 51.4897,
+    "lon": -0.13145,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04328.jpg"
+  },
+  {
+    "id": "JamCams_00001.06649",
+    "name": "Goldhawk Rd/Hammersmith Grove",
+    "lat": 51.5021,
+    "lon": -0.22886,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.06649.jpg"
+  },
+  {
+    "id": "JamCams_00001.02150",
+    "name": "Stratford Broadway/Gt Eastern Rd",
+    "lat": 51.5393,
+    "lon": -0.00055,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.02150.jpg"
+  },
+  {
+    "id": "JamCams_00001.09551",
+    "name": "Camden High St/Kentish Town Rd",
+    "lat": 51.5391,
+    "lon": -0.14265,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.09551.jpg"
+  },
+  {
+    "id": "JamCams_00001.09702",
+    "name": "Angel Islington",
+    "lat": 51.532,
+    "lon": -0.10647,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.09702.jpg"
+  },
+  {
+    "id": "JamCams_00001.03762",
+    "name": "A205 Christchurch Rd/A23 Brixton H",
+    "lat": 51.4452,
+    "lon": -0.12418,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03762.jpg"
+  },
+  {
+    "id": "JamCams_00001.04564",
+    "name": "Purley Way/Croydon Road",
+    "lat": 51.368,
+    "lon": -0.11885,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04564.jpg"
+  },
+  {
+    "id": "JamCams_00002.00865",
+    "name": "A406 Billet Upass E",
+    "lat": 51.60067,
+    "lon": -0.01594,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00002.00865.jpg"
+  },
+  {
+    "id": "JamCams_00001.08008",
+    "name": "A406 Gunnersbury Ave/Gunnersbury Ln",
+    "lat": 51.5006,
+    "lon": -0.2843,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.08008.jpg"
+  },
+  {
+    "id": "JamCams_00002.00823",
+    "name": "A12 Colville R 3732A",
+    "lat": 51.55903,
+    "lon": -0.00218,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00002.00823.jpg"
+  },
+  {
+    "id": "JamCams_00001.02264",
+    "name": "A13 Alfreds Way/Movers Ln",
+    "lat": 51.5303,
+    "lon": 0.09318,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.02264.jpg"
+  },
+  {
+    "id": "JamCams_00002.00268",
+    "name": "A2 Riefld/Rochstr",
+    "lat": 51.45795,
+    "lon": 0.08007,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00002.00268.jpg"
+  },
+  {
+    "id": "JamCams_00001.04616",
+    "name": "A3 Clapham Rd/Lingham St",
+    "lat": 51.4712,
+    "lon": -0.12362,
+    "imageUrl": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04616.jpg"
+  }
+]
